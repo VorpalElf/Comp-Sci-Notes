@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arch 10.2.md",
+                "file": "Lecture Notes/Live/COMS10015/Week 2/Arch 2.1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arch 10.2"
+              "title": "Arch 2.1"
             }
           },
           {
@@ -312,7 +312,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -335,8 +336,13 @@
   },
   "active": "141fcc0bf0a680aa",
   "lastOpenFiles": [
-    "Functional 10.1.md",
+    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.2.md",
+    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.1.md",
+    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.2.md",
+    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.3.md",
+    "Lecture Notes/Live/COMS10012/Software 1.md",
     "Arch 10.2.md",
+    "Functional 10.1.md",
     "Lecture Notes/Live/COMS10014/Maths A Summary.md",
     "Arch 10.1.md",
     "Maths 10.1.md",
@@ -360,13 +366,8 @@
     "Lecture Notes/Live/COMS10016/Functional/Functional 7.1.md",
     "Attachments/Pasted image 20261118100541.png",
     "Maths 8.2.md",
-    "Lecture Notes/Live/COMS10014/Week 8/Maths 8.1.md",
-    "Lecture Notes/Live/COMS10015/Week 8/Arch 8.2.md",
     "Lecture Notes/Live/COMS10014/Week 8",
-    "Lecture Notes/Live/COMS10015/Week 8/Arch 8.1.md",
     "Lecture Notes/Live/COMS10015/Week 8",
-    "Lecture Notes/Live/COMS10014/Week 2/Maths 2.1 & 2.2.md",
-    "Lecture Notes/Live/COMS10014/Week 1/Maths 1.2.md",
     "Attachments/Screenshot 2026-11-09 at 1.44.17 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.42.22 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.41.28 PM.png",
