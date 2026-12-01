@@ -48,7 +48,6 @@ E.g. $p \land q \lor r$  means $(p \land q) \lor r$
 | $\neg$        | Assume $\phi$ and derive $\bot$       | If we have both $\phi$ and $\neg \phi$, we may conclude any proposition $\psi$ we like |
 | $\top$        | We can always derive $\top$           |                                                                                        |
 | $\bot$        |                                       | If we have $\bot$, we may conclude any proposition                                     |
-|               |                                       |                                                                                        |
 ⭐️ LEM: $\phi \lor \neg \phi \equiv \top$
 💡Assume $p$ is true for $\Rightarrow$, as consequent always true if antecedent is false
 

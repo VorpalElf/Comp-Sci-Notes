@@ -4,53 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "aaa2395a53051afb",
+        "id": "f446d15e6b45af5e",
         "type": "tabs",
         "children": [
           {
-            "id": "1a45af6a913afc40",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Imperative 9.1"
-            }
-          },
-          {
-            "id": "5932c81fb37d2ad4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Functional Summary"
-            }
-          },
-          {
-            "id": "c8ccc329311f4072",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Maths 10.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Maths 10.1"
-            }
-          },
-          {
-            "id": "8ddbe9eec458ced7",
+            "id": "3f61d63bd7b198dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -62,51 +20,8 @@
               "icon": "lucide-file",
               "title": "Maths A Summary"
             }
-          },
-          {
-            "id": "2223f53f560f8528",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Functional 10.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Functional 10.1"
-            }
-          },
-          {
-            "id": "141fcc0bf0a680aa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lecture Notes/Live/COMS10015/Week 2/Arch 2.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Arch 2.1"
-            }
-          },
-          {
-            "id": "f42daf084f0cdc6d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Functional 2.1"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -306,6 +221,16 @@
               "icon": "timer",
               "title": "Time Tracker"
             }
+          },
+          {
+            "id": "268499d4d6c89ca3",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
           }
         ],
         "currentTab": 8
@@ -324,50 +249,51 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "omnisearch:Omnisearch": false,
       "audio-recorder:Start/stop recording": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-day-planner:Open Timeline": false,
       "obsidian-day-planner:Open Multi-Day View": false,
+      "omnisearch:Omnisearch": false,
+      "codeblock-language-detector:CodeBlock Language Detector": false,
       "glossary-linker:Glossary overview": false,
       "print:Print note": false,
       "task-board:Open task board": false
     }
   },
-  "active": "141fcc0bf0a680aa",
+  "active": "3f61d63bd7b198dc",
   "lastOpenFiles": [
-    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.2.md",
-    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.1.md",
-    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.2.md",
-    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.3.md",
-    "Lecture Notes/Live/COMS10012/Software 1.md",
-    "Arch 10.2.md",
-    "Functional 10.1.md",
-    "Lecture Notes/Live/COMS10014/Maths A Summary.md",
-    "Arch 10.1.md",
-    "Maths 10.1.md",
-    "Software 9.md",
-    "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
-    "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.1.md",
+    "Lecture Notes/Live/COMS10014/Week 3/Maths 3.2.md",
+    "Lecture Notes/Live/COMS10014/Week 3/Maths 3.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md",
+    "Maths 10.1.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9",
+    "Functional 10.1.md",
+    "Attachments/Screenshot 2026-11-20 at 10.36.53 AM.png",
+    "Arch 10.2.md",
+    "Arch 10.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.2.md",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md",
-    "Attachments/Screenshot 2026-11-20 at 10.36.53 AM.png",
-    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.2.md",
-    "Lecture Notes/Live/COMS10015/Arch TB1 Summary.md",
-    "Maths 9.2.md",
-    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.1.md",
-    "Lecture Notes/Live/COMS10014/Week 9",
-    "Lecture Notes/Live/COMS10014/Week 8/Maths 8.2.md",
-    "Maths 9.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
     "Lecture Notes/Live/COMS10016/Functional/Functional 7.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 1/Functional 1.md",
+    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.2.md",
+    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.1.md",
+    "Lecture Notes/Live/COMS10015/Arch TB1 Summary.md",
+    "Lecture Notes/Live/COMS10014/Week 9",
+    "Software 9.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 4/Functional 4.2.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 4/Functional 4.1.md",
     "Attachments/Pasted image 20261118100541.png",
-    "Maths 8.2.md",
-    "Lecture Notes/Live/COMS10014/Week 8",
+    "Lecture Notes/Live/COMS10014/Week 8/Maths 8.2.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Imperative 9.1.md",
+    "Lecture Notes/Live/COMS10015/Week 8/Arch 8.2.md",
+    "Lecture Notes/Live/COMS10015/Week 8/Arch 8.1.md",
     "Lecture Notes/Live/COMS10015/Week 8",
+    "Lecture Notes/Live/COMS10014/Week 8/Maths 8.1.md",
+    "Lecture Notes/Live/COMS10014/Week 8",
     "Attachments/Screenshot 2026-11-09 at 1.44.17 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.42.22 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.41.28 PM.png",
