@@ -60,7 +60,8 @@ User installed programs: `/usr/local`
 System-wide config: `/opt`
 Dynamic libraries: `/lib`
 
-### Package Managers
+### Applications
+
 | Command | Description                                                               |
 | ------- | ------------------------------------------------------------------------- |
 | `nano`  | Basic text editor                                                         |
