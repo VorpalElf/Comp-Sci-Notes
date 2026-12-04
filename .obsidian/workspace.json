@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "aaa2395a53051afb",
+        "id": "f446d15e6b45af5e",
         "type": "tabs",
         "children": [
           {
-            "id": "3429fec500f8998e",
+            "id": "3f61d63bd7b198dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lecture Notes/Live/COMS10014/Maths 11.1.md",
+                "file": "Lecture Notes/Live/COMS10014/Maths A Summary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Maths 11.1"
-            }
-          },
-          {
-            "id": "1c3e61b5d32c64f1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lecture Notes/Live/COMS10012/Software 4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Software 4"
+              "title": "Maths A Summary"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -236,6 +221,16 @@
               "icon": "timer",
               "title": "Time Tracker"
             }
+          },
+          {
+            "id": "268499d4d6c89ca3",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
           }
         ],
         "currentTab": 8
@@ -254,7 +249,6 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "omnisearch:Omnisearch": false,
       "audio-recorder:Start/stop recording": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-day-planner:Open Timeline": false,
@@ -265,41 +259,41 @@
       "task-board:Open task board": false
     }
   },
-  "active": "1c3e61b5d32c64f1",
+  "active": "3f61d63bd7b198dc",
   "lastOpenFiles": [
-    "Lecture Notes/Live/COMS10012/Software 3.md",
-    "Lecture Notes/Live/COMS10012/Software 2.md",
-    "Lecture Notes/Live/COMS10012/Software 1.md",
+    "Lecture Notes/Live/COMS10014/Week 3/Maths 3.1.md",
+    "Lecture Notes/Live/COMS10014/Week 2/Maths 2.1 & 2.2.md",
+    "Lecture Notes/Live/COMS10014/Week 1/Maths 1.2.md",
+    "Lecture Notes/Live/COMS10014/Week 1/Maths 1.1.md",
+    "Lecture Notes/Live/COMS10014/Maths A Summary.md",
+    "AI Notes/COMS10014/Boolean Algebra.md",
     "Maths 11.2.md",
+    "Lecture Notes/Live/COMS10015/Arch 10.2.md",
+    "Lecture Notes/Live/COMS10015/Arch 10.1.md",
     "Lecture Notes/Live/COMS10014/Maths 11.1.md",
     "Lecture Notes/Live/COMS10014/Maths 10.1.md",
-    "Attachments/Screenshot 2026-11-30 at 11.25.43 AM.png",
-    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.1.md",
-    "Lecture Notes/Live/COMS10015/Week 2/Arch 2.2.md",
-    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.2.md",
-    "Lecture Notes/Live/COMS10015/Week 1/Arch 1.3.md",
-    "Lecture Notes/Live/COMS10015/Arch 10.2.md",
-    "Functional 10.1.md",
-    "Lecture Notes/Live/COMS10014/Maths A Summary.md",
-    "Lecture Notes/Live/COMS10015/Arch 10.1.md",
     "Lecture Notes/Live/COMS10012/Software 9.md",
-    "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
-    "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.1.md",
+    "Attachments/Screenshot 2026-11-30 at 11.25.43 AM.png",
+    "Lecture Notes/Live/COMS10014/Week 3/Maths 3.2.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md",
+    "Maths 10.1.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md",
+    "Lecture Notes/Live/COMS10016/Imperative/Week 9",
+    "Functional 10.1.md",
+    "Attachments/Screenshot 2026-11-20 at 10.36.53 AM.png",
+    "Arch 10.2.md",
+    "Arch 10.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.2.md",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9",
-    "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md",
-    "Attachments/Screenshot 2026-11-20 at 10.36.53 AM.png",
-    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.2.md",
-    "Lecture Notes/Live/COMS10015/Arch TB1 Summary.md",
-    "Maths 9.2.md",
-    "Lecture Notes/Live/COMS10014/Week 9/Maths 9.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
+    "Lecture Notes/Live/COMS10016/Functional/Functional 7.1.md",
+    "Lecture Notes/Live/COMS10016/Functional/Week 1/Functional 1.md",
     "Lecture Notes/Live/COMS10014/Week 9",
     "Attachments/Pasted image 20261118100541.png",
-    "Lecture Notes/Live/COMS10014/Week 8",
     "Lecture Notes/Live/COMS10015/Week 8",
+    "Lecture Notes/Live/COMS10014/Week 8",
     "Attachments/Screenshot 2026-11-09 at 1.44.17 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.42.22 PM.png",
     "Attachments/Screenshot 2026-11-09 at 1.41.28 PM.png",
