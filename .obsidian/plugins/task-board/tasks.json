@@ -1,6 +1,6 @@
 {
     "VaultName": "UoB",
-    "Modified_at": "2026-12-04T23:43:57",
+    "Modified_at": "2026-12-05T22:11:28",
     "Pending": {
         "Templates/Lecture Notes.md": [],
         "Recipes/Chinese/窩蛋牛肉菜飯.md": [],
@@ -26,8 +26,6 @@
         "Lecture Notes/Live/COMS10012/Software 7.md": [],
         "Lecture Notes/Live/COMS10012/Software 5.md": [],
         "Lecture Notes/Live/COMS10012/Software 4.md": [],
-        "Lecture Notes/Live/COMS10012/Software 3.md": [],
-        "Lecture Notes/Live/COMS10012/Software 2.md": [],
         "Lecture Notes/Archived/COMS10015/Week 2/Arch 2.3.md": [],
         "Lecture Notes/Archived/COMS10015/Week 2/Arch 2.2.md": [],
         "Lecture Notes/Archived/COMS10015/Week 1/Arch 1.md": [],
@@ -48,8 +46,7 @@
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md": [],
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md": [],
         "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md": [],
-        "Lecture Notes/Live/COMS10014/Maths 10.1.md": [],
-        "AI Notes/COMS10014/Boolean Algebra.md": []
+        "Lecture Notes/Live/COMS10014/Maths 10.1.md": []
     },
     "Completed": {
         "Learning Diary/30-08-2026.md": [
@@ -104,8 +101,6 @@
         "Lecture Notes/Live/COMS10012/Software 7.md": [],
         "Lecture Notes/Live/COMS10012/Software 5.md": [],
         "Lecture Notes/Live/COMS10012/Software 4.md": [],
-        "Lecture Notes/Live/COMS10012/Software 3.md": [],
-        "Lecture Notes/Live/COMS10012/Software 2.md": [],
         "Lecture Notes/Archived/COMS10015/Week 2/Arch 2.3.md": [],
         "Lecture Notes/Archived/COMS10015/Week 2/Arch 2.2.md": [],
         "Lecture Notes/Archived/COMS10015/Week 1/Arch 1.md": [],
@@ -126,7 +121,6 @@
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.2.md": [],
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md": [],
         "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md": [],
-        "Lecture Notes/Live/COMS10014/Maths 10.1.md": [],
-        "AI Notes/COMS10014/Boolean Algebra.md": []
+        "Lecture Notes/Live/COMS10014/Maths 10.1.md": []
     }
 }
