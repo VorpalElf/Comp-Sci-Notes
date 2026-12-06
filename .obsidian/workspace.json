@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Software 2"
             }
+          },
+          {
+            "id": "f123d5547a7200fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Software AI Summary.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Software AI Summary"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -259,10 +274,11 @@
       "task-board:Open task board": false
     }
   },
-  "active": "3f61d63bd7b198dc",
+  "active": "f123d5547a7200fb",
   "lastOpenFiles": [
-    "Lecture Notes/Live/COMS10012/Software 3.md",
     "Lecture Notes/Live/COMS10012/Software 2.md",
+    "Software AI Summary.md",
+    "Lecture Notes/Live/COMS10012/Software 3.md",
     "Lecture Notes/Live/COMS10014/Maths A Summary.md",
     "Lecture Notes/Live/COMS10014/Week 3/Maths 3.1.md",
     "Lecture Notes/Live/COMS10014/Week 2/Maths 2.1 & 2.2.md",
@@ -289,7 +305,6 @@
     "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.1.md",
     "Lecture Notes/Live/COMS10016/Functional/Week 2/Functional 2.2.md",
-    "Lecture Notes/Live/COMS10016/Functional/Functional Summary.md",
     "Lecture Notes/Live/COMS10014/Week 9",
     "Attachments/Pasted image 20261118100541.png",
     "Lecture Notes/Live/COMS10015/Week 8",
