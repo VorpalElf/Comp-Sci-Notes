@@ -1,6 +1,6 @@
 {
     "VaultName": "UoB",
-    "Modified_at": "2026-12-13T02:10:08",
+    "Modified_at": "2026-12-13T12:31:18",
     "Pending": {
         "Templates/Lecture Notes.md": [],
         "Recipes/Chinese/窩蛋牛肉菜飯.md": [],
@@ -44,11 +44,10 @@
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md": [],
         "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md": [],
         "Lecture Notes/Live/COMS10014/Maths 10.1.md": [],
-        "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary.md": [],
-        "Lecture Notes/Live/COMS10014/Week 5/Maths 5.1.md": [],
-        "Lecture Notes/Live/COMS10014/Week 7/Maths 7.2.md": [],
-        "Lecture Notes/Live/COMS10014/Week 8/Maths 8.1.md": [],
-        "Lecture Notes/Live/COMS10014/Week 4/Maths 4.2.md": []
+        "Lecture Notes/Live/COMS10014/Week 7/Maths 7.1.md": [],
+        "Lecture Notes/Live/COMS10014/Week 5/Maths 5.2.md": [],
+        "Lecture Notes/Live/COMS10014/Week 4/Maths 4.1.md": [],
+        "Lecture Notes/Live/COMS10014/Maths A Summary.md": []
     },
     "Completed": {
         "Learning Diary/30-08-2026.md": [
@@ -121,10 +120,9 @@
         "Lecture Notes/Live/COMS10016/Imperative/Week 9/Imperative 9.1.md": [],
         "Lecture Notes/Live/COMS10016/Functional/Week 3/Functional 3.2.md": [],
         "Lecture Notes/Live/COMS10014/Maths 10.1.md": [],
-        "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary.md": [],
-        "Lecture Notes/Live/COMS10014/Week 5/Maths 5.1.md": [],
-        "Lecture Notes/Live/COMS10014/Week 7/Maths 7.2.md": [],
-        "Lecture Notes/Live/COMS10014/Week 8/Maths 8.1.md": [],
-        "Lecture Notes/Live/COMS10014/Week 4/Maths 4.2.md": []
+        "Lecture Notes/Live/COMS10014/Week 7/Maths 7.1.md": [],
+        "Lecture Notes/Live/COMS10014/Week 5/Maths 5.2.md": [],
+        "Lecture Notes/Live/COMS10014/Week 4/Maths 4.1.md": [],
+        "Lecture Notes/Live/COMS10014/Maths A Summary.md": []
     }
 }
