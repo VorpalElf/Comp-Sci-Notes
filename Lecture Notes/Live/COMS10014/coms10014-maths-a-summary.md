@@ -11,7 +11,7 @@ Propositions evaluate to true ($\top$ or $1$) or false ($\bot$ or $0$), and comp
 | Name | Common | Definition | Notation |
 | --- | --- | --- | --- |
 | Conjunction | AND | Both propositions must be true | $p \land q$ |
-| Disjunction | OR | At least one proposition is true | $p \lor q$ |
+| Disjunction | OR | Either proposition is true | $p \lor q$ |
 | Negation | NOT | Flips $\top$ to $\bot$ and $\bot$ to $\top$ | $\neg p$ |
 | Implication | IF... THEN... | False only when $p$ is $\top$ and $q$ is $\bot$ | $p \implies q$ |
 | Exclusive Or | XOR | True when exactly one input is true | $p \oplus q$ |
@@ -114,13 +114,13 @@ A **set** is an unordered collection of distinct elements, completely determined
   * **Difference**: $A \setminus B = \{x \in A \mid x \notin B\} = A \cap B^c$
   * **Complement**: $A^c = U \setminus A = \{x \in U \mid x \notin A\}$
 
-| Set Law | Identity 1 | Identity 2 |
-| --- | --- | --- |
-| De Morgan | $(A \cup B)^c = A^c \cap B^c$ | $(A \cap B)^c = A^c \cup B^c$ |
-| Distributive | $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$ | $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ |
-| Excluded Middle | $A \cup A^c = U$ | $A \cap A^c = \emptyset$ |
-| Elimination | $A \cup \emptyset = A$, $A \cup U = U$ | $A \cap \emptyset = \emptyset$, $A \cap U = A$ |
-| Complement | $(A^c)^c = A$ | $U^c = \emptyset$, $\emptyset^c = U$ |
+| Set Law         | Identity 1                                       | Identity 2                                       |
+| --------------- | ------------------------------------------------ | ------------------------------------------------ |
+| De Morgan       | $(A \cup B)^c = A^c \cap B^c$                    | $(A \cap B)^c = A^c \cup B^c$                    |
+| Distributive    | $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$ | $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ |
+| Excluded Middle | $A \cup A^c = U$                                 | $A \cap A^c = \emptyset$                         |
+| Elimination     | $A \cup \emptyset = A$, $A \cup U = U$           | $A \cap \emptyset = \emptyset$, $A \cap U = A$   |
+| Complement      | $(A^c)^c = A$                                    | $U^c = \emptyset$, $\emptyset^c = U$             |
 
 * **Indexed Families**: $\bigcup_{i \in I} A_i$ (elements in at least one $A_i$) and $\bigcap_{i \in I} A_i$ (elements in every $A_i$).
 * **Sets of Sets ($\in$ vs $\subseteq$)**: All four combinations of $X \in Y$ and $X \subseteq Y$ are possible (e.g., for $A = \{1\}$ and $D = \{\{1\}\}$, $A \in D$ holds but $A \subseteq D$ does not).
