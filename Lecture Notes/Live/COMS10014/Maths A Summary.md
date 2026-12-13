@@ -149,8 +149,8 @@ Empty sets
 - Set A & B is the set of ordered pairs $\{ (x,y) \space | \space x \in A \land y \in B\}$
 - Let $A = \{ 1, 2, 3 \}$ and $B = \{ x, y \}$, then $$A \times B = \{ (1, x), (1, y), (2, x), (2, y), (3, x), (3, y) \}$$
 ### Set Restriction vs Projection
+- Truth set: $\{ x \space | \space x \in D \land P(x)\}$ (i.e. all elements of $D$, where $P(x)$ is true)
 - 
-
 
 ## Week 6: Functions
 #### Properties of Functions
