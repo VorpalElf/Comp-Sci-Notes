@@ -160,6 +160,10 @@ Empty sets
 	- For every element $b$ in $B$, there is an element $a$ in $A$, such that $f(a) = b$
 3. Bijective (i.e. one-to-one correspondence)
 	- If it's both <mark style="background: #FFB86CA6;">injective & surjective</mark>
+### Inverse of Functions
+- Original function needs to be a bijection
+### Preimage
+- 
 
 
 
