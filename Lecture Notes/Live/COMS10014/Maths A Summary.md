@@ -109,8 +109,50 @@ $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | $\forall$ | Let $x$ be an arbitrary element of $D$<br>Make no further assumptions of $x$ beyond $D$<br><br>🚨 $x$ must not be a free variable<br>which ensures x is truly arbitrary and not secretly fixed by some hypothesis | If we have $\forall x$, we can conclude $P(t)$ where $t \in D$                                               |
 | $\exists$ | If we have $P(t)$ where $t \in D$, we may conclude & take $t$ as witness                                                                                                                                          | If we have $\exists x$ and from the assumption $P(x_0)$, where $x_0$ is fresh, we may prove and conclude $Q$ |
+## Week 5: Set Theory
+- Sets: an <mark style="background: #FFB86CA6;">unordered</mark> collection of <mark style="background: #BBFABBA6;">distinct objects</mark> called elements.
+- Universal: $\mathcal{U}$, Empty: $\emptyset$
+- Difference: $A \backslash B = A \cap B^C$
 
-## Week 5: Functions
+| Name         | Expressions                                                                                                                |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| De Morgan's  | $(A \cup B)^C = A^C \cap B^C$<br>$(A \cap B)^C = A^C \cup B^C$                                                             |
+| Commutative  | $A \cup B = B \cup A$<br>$A \cap B = B \cap A$                                                                             |
+| Associative  | $A \cup (B \cup C) = (A \cup B) \cup C$<br>$A \cap (B \cap C) = (A \cap B) \cap C$                                         |
+| Distributive | $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$<br>$A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$                       |
+| Idempotent   | $A \cup A = A$<br>$A \cap A = A$                                                                                           |
+| LEM          | $A \cap A^C = \emptyset$<br>$A \cup A^C = \mathcal{U}$                                                                     |
+| Complement   | $(A^C)^C = A$<br>$\mathcal{U}^C = \emptyset$ and $\emptyset^C = \mathcal{U}$                                               |
+| Elimination  | $A \cup \emptyset = A$ and $A \cap \emptyset = \emptyset$<br>$A \cup mathcal{U} = mathcal{U}$ and $A \cap \mathcal{U} = A$ |
+💡To prove sets, unpack stuff first, then apply combinatorics law
+### Subset vs Membership
+$\subseteq$ : Element in another set
+$\in$ : Set in another set
+E.g. $A=\{1\}, B=\{1,2\}$
+where $A \subseteq B$ and $A \notin B$
+### Peano Construction
+Empty sets
+- $\emptyset = \{\}$: Empty set contains no elements
+- $\{\emptyset\}$: Contains 1 element (the empty set)
+- $\{\{\emptyset\}\}$: Contains a set that contains the empty set
+### Cardinality
+- Number of elements contain in a **finite set**
+1. $\emptyset = 0$
+2. $|A \cup B| \leq |A|+|B|$, if $|A \cup B| = 0$
+3. $|A \cap B| \leq min(|A|,|B|)$
+4. $|A \cup B| = |A| + |B| - |A+B|$ (i.e. A, B - A and B)
+### Power Set
+- Set containing all the subset of A
+- Denoted as $\mathcal{P}(A)$ or $2^A$
+- Let $A = \{ 1, 2, 3 \}$, then $\mathcal{P}(A) = \{ \emptyset, \{1\}, \{2\}, \{3\}, \{1, 2\}, \{1, 3\}, \{2, 3\}, \{1, 2, 3\} \}$
+### Cartesian Product
+- Set A & B is the set of ordered pairs $\{ (x,y) \space | \space x \in A \land y \in B\}$
+- Let $A = \{ 1, 2, 3 \}$ and $B = \{ x, y \}$, then $$A \times B = \{ (1, x), (1, y), (2, x), (2, y), (3, x), (3, y) \}$$
+### Set Restriction vs Projection
+- Truth set: $\{ x \space | \space x \in D \land P(x)\}$ (i.e. all elements of $D$, where $P(x)$ is true)
+- 
+
+## Week 6: Functions
 #### Properties of Functions
 1. Injective (i.e. one-to-one)
 	- If 2 outputs are the same, the inputs of those 2 should also be the same
@@ -118,6 +160,7 @@ $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 	- For every element $b$ in $B$, there is an element $a$ in $A$, such that $f(a) = b$
 3. Bijective (i.e. one-to-one correspondence)
 	- If it's both <mark style="background: #FFB86CA6;">injective & surjective</mark>
+
 
 
 ---
