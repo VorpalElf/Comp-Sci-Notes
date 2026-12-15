@@ -188,7 +188,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 ## Week 7: Induction
 1. Prove base case $S(0)$
 2. Prove induction step $S(n) \Rightarrow S(n+1)$
-3. 
+💡Sub R(n) into L(n), when you've found L(n+1)
 
 
 
