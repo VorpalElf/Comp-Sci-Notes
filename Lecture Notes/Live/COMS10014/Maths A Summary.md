@@ -176,16 +176,19 @@ Empty sets
 ## Week 6.2 Relations
 Binary relation of R on A $= R \subseteq A \times A$
 
-| Property      | Definition                                                                     | Examples                 |
-| ------------- | ------------------------------------------------------------------------------ | ------------------------ |
-| Reflexive     | iff $\forall x \in A (x,x) \in R$                                              | ✅ $\leq$ and $=$ <br>❌ < |
-| Symmetric     | iff $\forall x, y \in A ((x,y) \in R \Rightarrow (y,x) \in R)$                 | ✅ $=$<br>❌$\leq$ and <   |
-| Antisymmetric | Opposite of symmetric                                                          | ✅ $\leq$ and <<br>❌ $=$  |
-| Transitive    | $\forall x,y,z \in A (((x,y) \in R \land (y,z) \in R) \Rightarrow (x,z) \in R$ | ✅ $=$, $\leq$, and <     |
+| Property                                 | Definition                                                                     | Examples                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------ | ------------------------ |
+| Reflexive                                | iff $\forall x \in A (x,x) \in R$                                              | ✅ $\leq$ and $=$ <br>❌ < |
+| Symmetric<br>(Two-way $\Leftrightarrow$) | iff $\forall x, y \in A ((x,y) \in R \Rightarrow (y,x) \in R)$                 | ✅ $=$<br>❌$\leq$ and <   |
+| Antisymmetric                            | Opposite of symmetric                                                          | ✅ $\leq$ and <<br>❌ $=$  |
+| Transitive                               | $\forall x,y,z \in A (((x,y) \in R \land (y,z) \in R) \Rightarrow (x,z) \in R$ | ✅ $=$, $\leq$, and <     |
 - Powers: $R^n= R \circ R^{n-1}$
 - Parital orders: Reflexive, antisymmetric and transitive
 - Equivalence Relation: Reflexive, symmetric, and transitive.
-- 
+## Week 7: Induction
+1. Prove base case $S(0)$
+2. Prove induction step $S(n) \Rightarrow S(n+1)$
+3. 
 
 
 
