@@ -189,7 +189,12 @@ Binary relation of R on A $= R \subseteq A \times A$
 1. Prove base case $S(0)$
 2. Prove induction step $S(n) \Rightarrow S(n+1)$
 💡Sub R(n) into L(n), when you've found L(n+1)
-
+### Structural Induction
+- Used for recursively defined structures
+- To prove $Z$, prove $A \rightarrow B \rightarrow C...$
+## Week 8: Advanced Set Theory
+- Min: $\cap$, Max: $\cup$
+- 
 
 
 
