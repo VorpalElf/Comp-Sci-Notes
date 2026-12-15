@@ -152,7 +152,7 @@ Empty sets
 - Truth set: $\{ x \space | \space x \in D \land P(x)\}$ (i.e. all elements of $D$, where $P(x)$ is true)
 - 
 
-## Week 6: Functions
+## Week 6.1: Functions
 #### Properties of Functions
 1. Injective (i.e. one-to-one)
 	- If 2 outputs are the same, the inputs of those 2 should also be the same
@@ -160,10 +160,33 @@ Empty sets
 	- For every element $b$ in $B$, there is an element $a$ in $A$, such that $f(a) = b$
 3. Bijective (i.e. one-to-one correspondence)
 	- If it's both <mark style="background: #FFB86CA6;">injective & surjective</mark>
-### Inverse of Functions
-- Original function needs to be a bijection
-### Preimage
+
+| Property               | Definition                                           | Arrow Diagram Intuition                             |     |
+| ---------------------- | ---------------------------------------------------- | --------------------------------------------------- | --- |
+| Injective (One-to-One) | $\forall x, y \in A.\, (f(x) = f(y) \implies x = y)$ | Every $b \in B$ has **at most one** incoming arrow  |     |
+| Surjective (Onto)      | $\forall b \in B.\, \exists a \in A.\, f(a) = b$     | Every $b \in B$ has **at least one** incoming arrow |     |
+| Bijective              | Both injective and surjective                        | Every $b \in B$ has **exactly one** incoming arrow  |     |
+
+| Property    | Definition                                                                                  | Exists          |
+| ----------- | ------------------------------------------------------------------------------------------- | --------------- |
+| Inverse     | The domain value of a given output (e.g.  $f^{-1}(a) = \{2\}$)                              | Bijective only  |
+| Preimage    | Sets of value of a given output (e.g. $f^{-1}(b) = \{2, -2 \} \space \| \space f(b) = b^2$) | All functions   |
+| Image       | Folded set of range values (e.g. $\{ -2, -1, 0, 1, 2 \} \rightarrow \{0,1,4,9 \}$)          | Surjective only |
+| Composition | Take the value from the previous function as the argument                                   |                 |
+## Week 6.2 Relations
+Binary relation of R on A $= R \subseteq A \times A$
+
+| Property      | Definition                                                                     | Examples                 |
+| ------------- | ------------------------------------------------------------------------------ | ------------------------ |
+| Reflexive     | iff $\forall x \in A (x,x) \in R$                                              | ✅ $\leq$ and $=$ <br>❌ < |
+| Symmetric     | iff $\forall x, y \in A ((x,y) \in R \Rightarrow (y,x) \in R)$                 | ✅ $=$<br>❌$\leq$ and <   |
+| Antisymmetric | Opposite of symmetric                                                          | ✅ $\leq$ and <<br>❌ $=$  |
+| Transitive    | $\forall x,y,z \in A (((x,y) \in R \land (y,z) \in R) \Rightarrow (x,z) \in R$ | ✅ $=$, $\leq$, and <     |
+- Powers: $R^n= R \circ R^{n-1}$
+- Parital orders: Reflexive, antisymmetric and transitive
+- Equivalence Relation: Reflexive, symmetric, and transitive.
 - 
+
 
 
 

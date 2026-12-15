@@ -135,13 +135,20 @@ A **set** is an unordered collection of distinct elements, completely determined
 
 For non-empty sets $A$ (domain) and $B$ (codomain), a **function** $f : A \to B$ is a subset of $A \times B$ where every $a \in A$ appears **exactly once** on the left-hand side of a pair $(a, b)$.
 
-| Property | Definition | Arrow Diagram Intuition |
-| --- | --- | --- |
-| Injective (One-to-One) | $\forall x, y \in A.\, (f(x) = f(y) \implies x = y)$ | Every $b \in B$ has **at most one** incoming arrow |
-| Surjective (Onto) | $\forall b \in B.\, \exists a \in A.\, f(a) = b$ | Every $b \in B$ has **at least one** incoming arrow |
-| Bijective | Both injective and surjective | Every $b \in B$ has **exactly one** incoming arrow |
+| Property               | Definition                                           | Arrow Diagram Intuition                             |
+| ---------------------- | ---------------------------------------------------- | --------------------------------------------------- |
+| Injective (One-to-One) | $\forall x, y \in A.\, (f(x) = f(y) \implies x = y)$ | Every $b \in B$ has **at most one** incoming arrow  |
+| Surjective (Onto)      | $\forall b \in B.\, \exists a \in A.\, f(a) = b$     | Every $b \in B$ has **at least one** incoming arrow |
+| Bijective              | Both injective and surjective                        | Every $b \in B$ has **exactly one** incoming arrow  |
 
-* **Inverse ($f^{-1} : B \to A$)**: Exists iff $f$ is bijective; $f^{-1}(b) = a \iff f(a) = b$.
+
+| Property    | Definition                                                                                  | Exists          |
+| ----------- | ------------------------------------------------------------------------------------------- | --------------- |
+| Inverse     | The domain value of a given output (e.g.  $f^{-1}(a) = \{2\}$)                              | Bijective only  |
+| Preimage    | Sets of value of a given output (e.g. $f^{-1}(b) = \{2, -2 \} \space \| \space f(b) = b^2$) | All functions   |
+| Image       | Folded set of range values (e.g. $\{ -2, -1, 0, 1, 2 \} \rightarrow \{0,1,4,9 \}$)          | Surjective only |
+| Composition | Take the value from the previous function as the argument                                   |                 |
+- **Inverse ($f^{-1} : B \to A$)**: Exists iff $f$ is bijective; $f^{-1}(b) = a \iff f(a) = b$.
 * **Preimage ($f^* : B \to \mathcal{P}(A)$)**: Always exists for any function: $f^*(b) = \{a \in A \mid f(a) = b\}$. For bijections, $f^*(b) = \{f^{-1}(b)\}$.
 * **Image**: $\{f(a) \mid a \in A\} = \{b \in B \mid \exists a \in A.\, f(a) = b\}$. Equals $B$ iff $f$ is surjective. Direct image of $S \subseteq A$ is $f_*(S) = \{f(s) \mid s \in S\}$.
 * **Composition ($g \circ f : A \to C$)**: For $f: A \to B$ and $g: B \to C$, $(g \circ f)(a) = g(f(a))$. Composition preserves injectivity and surjectivity.
