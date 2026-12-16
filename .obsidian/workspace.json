@@ -111,8 +111,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "e3f4fa761d50093d",
@@ -287,12 +286,12 @@
       "task-board:Open task board": false
     }
   },
-  "active": "b793f07a9de403a3",
+  "active": "43d5d65b036b5445",
   "lastOpenFiles": [
     "Lecture Notes/Live/COMS10014/Maths A Test.pdf",
+    "Lecture Notes/Live/COMS10014/Maths A Test.md",
     "Lecture Notes/Live/COMS10014/Maths A Test_tmp.html",
     "Lecture Notes/Live/COMS10014/Maths A Summary.md",
-    "Lecture Notes/Live/COMS10014/Maths A Test.md",
     "Lecture Notes/Live/COMS10014/Maths A Summary.pdf",
     "Lecture Notes/Live/COMS10014/Maths A Summary_tmp.html",
     "Lecture Notes/Live/COMS10014/Maths 11.1.md",
@@ -334,7 +333,6 @@
     "Attachments/Screenshot 2026-11-09 at 1.32.06 PM.png",
     "Attachments/Screenshot 2026-11-05 at 11.47.44 AM.png",
     "Attachments/Screenshot 2026-11-05 at 11.47.20 AM.png",
-    "Lecture Notes/Live/COMS10015/Week 7",
     "Untitled.canvas"
   ]
 }
