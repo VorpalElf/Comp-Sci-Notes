@@ -1,13 +1,7 @@
 ## 1. Boolean Algebra
 ### Operator Precedence
-1. Parentheses
-2. Negation
-3. Conjunction
-4. Disjunction
-5. Implication
-
+() > $\neg$ > $\land$ > $\lor$ > $\Rightarrow$
 > 💡 Treat AND as $\times$, OR as $+$
-
 ### Laws of Boolean Algebra
 | Name        | Axiom 1      | Axiom 2      |
 | ----------- | ------------ | ------------ |
@@ -15,9 +9,6 @@
 | Null        | $x ∧ 0 ≡ 0$  | $x ∨ 1 ≡ 1$  |
 | Idempotency | $x ∧ x ≡ x$  | $x ∨ x ≡ x$  |
 | Inverse     | $x ∧ ¬x ≡ 0$ | $x ∨ ¬x ≡ 1$ |
-
-> ⭐️ Idempotency: It's just the same, so operators doesn't matter
-
 
 | Name          | Axiom(s)                                                   | Hints 💡                                  |
 | ------------- | ---------------------------------------------------------- | ----------------------------------------- |
@@ -32,14 +23,9 @@
 
 ---
 ## 2. Natural Deduction
-- Propositions as evidence
-- Proof $\approx$ providing evidence
-- Assumption: A condition under which we believe the goal follows
-- Goal: Proposition trying to prove
 
 |               | Introduction                    | Elimination                                                                            |
 | ------------- | ------------------------------- | -------------------------------------------------------------------------------------- |
-| Definition    | Constructs information required | Extract information based on assumption and prove something else                       |
 | $\Rightarrow$ | Assume $\phi$ and prove $\psi$  | If we have $\phi \Rightarrow \psi$ and we have $\phi$, we may conclude $\psi$          |
 | $\land$       | Prove both $\phi$ and $\psi$    | If we have $\phi \land \psi$, we may conclude $\phi$ and separately conclude $\psi$    |
 | $\lor$        | Prove $\phi$ and/or $\psi$      | Assuming either $\phi$ or $\psi$, we may prove $\rho$                                  |
@@ -53,13 +39,6 @@
 ---
 
 ## 3. Predicates & Qualifiers
-#### Predicates
-- Statements that contain variables
-- Can have any number of variables
-- E.g. The temperature is greater than 18˚C
-### Quantifiers
-- A way to create a proposition from a propositional function
-- Domain: The set of values that a variable can take
 #### Universal
  - $\forall$, "for all" elements
  - $\forall x \space P(x)$ is true, if all elements are true
@@ -72,14 +51,11 @@
 #### Empty Domains
 - $\forall x \space P(x)$ is vacuously true, because no elements are false
 - $\exists x \space P(x)$ is trivially false, because no elements are true
-
 ### De Morgan's Laws for Quantifiers
 $\neg \forall x \space P(x) \equiv \exists x \space \neg P(x)$
 $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 - Move negations, change operators
-
 ---
-
 ## 4. Proofs
 ### Proof Strategies
 | Strategy         | Goal              | Approach                         |
@@ -114,7 +90,6 @@ $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 | $\exists$ | If we have $P(t)$ where $t \in D$, we may conclude & take $t$ as witness                                                                                                                                          | If we have $\exists x$ and from the assumption $P(x_0)$, where $x_0$ is fresh, we may prove and conclude $Q$ |
 
 ---
-
 ## 5. Set Theory
 - Sets: an <mark style="background: #FFB86CA6;">unordered</mark> collection of <mark style="background: #BBFABBA6;">distinct objects</mark> called elements.
 - Universal: $\mathcal{U}$, Empty: $\emptyset$
@@ -158,18 +133,10 @@ Empty sets
 - Let $A = \{ 1, 2, 3 \}$ and $B = \{ x, y \}$, then $$A \times B = \{ (1, x), (1, y), (2, x), (2, y), (3, x), (3, y) \}$$
 ### Set Restriction vs Projection
 - Truth set: $\{ x \space | \space x \in D \land P(x)\}$ (i.e. all elements of $D$, where $P(x)$ is true)
--
 
 ---
-
 ## 6. Functions
 #### Properties of Functions
-1. Injective (i.e. one-to-one)
-	- If 2 outputs are the same, the inputs of those 2 should also be the same
-2. Surjective (i.e. onto)
-	- For every element $b$ in $B$, there is an element $a$ in $A$, such that $f(a) = b$
-3. Bijective (i.e. one-to-one correspondence)
-	- If it's both <mark style="background: #FFB86CA6;">injective & surjective</mark>
 
 | Property               | Definition                                           | Arrow Diagram Intuition                             |
 | ---------------------- | ---------------------------------------------------- | --------------------------------------------------- |
@@ -185,7 +152,6 @@ Empty sets
 | Composition | Take the value from the previous function as the argument                                   |                 |
 
 ---
-
 ## 7. Relations
 Binary relation of R on A $= R \subseteq A \times A$
 
@@ -202,9 +168,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 ## 8. Induction
 1. Prove base case $S(0)$
 2. Prove induction step $S(n) \Rightarrow S(n+1)$
-
 >💡Sub R(n) into L(n), when you've found L(n+1)
-
 ### Structural Induction
 - Used for recursively defined structures
 - To prove $Z$, prove $A \rightarrow B \rightarrow C...$
@@ -229,7 +193,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 - Adjacency: Treat it as one block, then swap within the block (e.g. $7! \cdot 2!$)
 - Circular order: $(n-1)!$
 ### Counting Functions
-Arbitrary: $|B|^{|A|}$     Injective: $P(|B|, |A|)$      Bijective: $n!$
+Arbitrary: $|B|^{|A|}$ &nbsp; &nbsp; &nbsp; Injective: $P(|B|, |A|)$ &nbsp; &nbsp; &nbsp; Bijective: $n!$
 ### Counting Relations
 - from A to B: $2^{mn}$
 - on A (i.e. $A \times A$): $2^{m^2}$
@@ -241,7 +205,7 @@ Arbitrary: $|B|^{|A|}$     Injective: $P(|B|, |A|)$      Bijective: $n!$
 - Pascal's Identity: $\binom n k = \binom{n-1}{k-1} + \binom{n-1|}{k}$
 - Counting subsets: $\sum^n_{k=0} \binom n k$
 - Multinomial: $\binom n {k_1,...,k_m} = \frac{n!}{k_1!...k_m!}$
-**Inclusion-Exclusion Principle**:
+- **Inclusion-Exclusion Principle**:
   * Two sets: $|A \cup B| = |A| + |B| - |A \cap B|$.
   * Three sets: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|$.
 
@@ -256,8 +220,6 @@ Arbitrary: $|B|^{|A|}$     Injective: $P(|B|, |A|)$      Bijective: $n!$
 ### Probability Space
 1. $P(\Omega) = 1$, i.e. all probability adds up to 1
 2. $P\left(\bigcup_i E_i\right) = \sum_i P(E_i)$, i.e. at most one mutually exclusive events can occur
-### Uniform Distribution
-- Every individual outcome has the exact same probability, within a finite sample space
 ### Probability Distribution
 - $P(\emptyset) = 0$
 - If $S \subseteq T$ then $P(S) \leq P(T)$
@@ -277,7 +239,6 @@ B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
 \end{array}$$
 
 ---
-
 ## 12. Conditional Probability
 - $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$, i.e. Given that B has occurred, find probability of A
 - For a partition $\{B_i\}$ of $\Omega$, $P(A) = \sum_i P(A \mid B_i) P(B_i)$.
@@ -285,7 +246,6 @@ B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
 - Independence: Probability of this event won't affect the others' probability
 
 ---
-
 ## 13. Random Variables
 - Probability Mass Function $p_X(x)$: $P(X=x)$
 - Cumulative Distribution Function $c_X(x)$: $P(X \leq x)$
@@ -293,7 +253,6 @@ B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
 - Marginal Distribution: $P(Y=y) = \sum_x P(X=x, Y=y)$
 
 ---
-
 ## 14. Expectations
 ### Expected Value
 - **Theoretical** <mark style="background: #FFB86CA6;">mean</mark>
@@ -332,7 +291,3 @@ B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
 | Continuous Uniform Distribution $[a,b]$ | $\frac 1 {b-a}$                                                        | $\frac 1 2 (a+b)$ | $\frac 1 {12} (b-a)^2$ |
 | Exponential                             | $\lambda e^{-\lambda x}$                                               | $\frac 1 \lambda$ | $\frac 1 {\lambda^2}$  |
 | Normal $N(\mu, \sigma^2)$               | $\frac{1}{\sigma \sqrt{2\pi}}e^{-\frac 1 2 (\frac {x-\mu}{\sigma})^2}$ | $\mu$             | $\sigma^2$             |
-|                                         |                                                                        |                   |                        |
-
----
-#Summary
