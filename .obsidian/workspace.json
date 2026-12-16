@@ -265,8 +265,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -289,17 +288,17 @@
   },
   "active": "43d5d65b036b5445",
   "lastOpenFiles": [
+    "Lecture Notes/Live/COMS10014/Maths A Summary.pdf",
+    "Lecture Notes/Live/COMS10014/Maths A Summary_tmp.html",
     "Lecture Notes/Live/COMS10014/Maths 11.1.md",
-    "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary.md",
     "Maths 11.2.md",
     "Lecture Notes/Live/COMS10014/Maths A Summary.md",
+    "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary.md",
     "Lecture Notes/Live/COMS10014/Week 9/Maths 9.1.md",
     "Lecture Notes/Live/COMS10014/Maths 10.1.md",
     "Lecture Notes/Live/COMS10014/Week 4/Maths 4.2.md",
     "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary.pdf",
     "Lecture Notes/Live/COMS10014/coms10014-maths-a-summary_tmp.html",
-    "Lecture Notes/Live/COMS10014/Maths A Summary.pdf",
-    "Lecture Notes/Live/COMS10014/Maths A Summary_tmp.html",
     "Lecture Notes/Live/COMS10014/Week 9/Maths 9.2.md",
     "Lecture Notes/Live/COMS10014/Week 5/Maths 5.2.md",
     "Lecture Notes/Live/COMS10014/Week 5/Maths 5.1.md",
@@ -318,7 +317,6 @@
     "Lecture Notes/Live/COMS10014/Week 1/Maths 1.1.md",
     "AI Notes/COMS10014/Boolean Algebra.md",
     "Lecture Notes/Live/COMS10015/Arch 10.2.md",
-    "Lecture Notes/Live/COMS10015/Arch 10.1.md",
     "Attachments/Screenshot 2026-11-30 at 11.25.43 AM.png",
     "Lecture Notes/Live/COMS10016/Imperative/Week 9",
     "Attachments/Screenshot 2026-11-20 at 10.36.53 AM.png",
