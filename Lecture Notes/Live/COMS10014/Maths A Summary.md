@@ -1,4 +1,4 @@
-## Week 1: Boolean Algebra
+## 1. Boolean Algebra
 | Name        | Common        | Definition                                        | Notations      |
 | ----------- | ------------- | ------------------------------------------------- | -------------- |
 | Conjunction | AND           | Both propositions must be true                    | $p \land q$    |
@@ -33,7 +33,8 @@ E.g. $p \land q \lor r$  means $(p \land q) \lor r$
 | Implication   | $x ⇒ y ≡ ¬x ∨ y$                                           | one-way                                   |
 | Involution    | $¬¬x ≡ x$                                                  |                                           |
 
-## Week 2: Natural Deduction
+---
+## 2. Natural Deduction
 - Propositions as evidence
 - Proof $\approx$ providing evidence
 - Assumption: A condition under which we believe the goal follows
@@ -51,7 +52,8 @@ E.g. $p \land q \lor r$  means $(p \land q) \lor r$
 ⭐️ LEM: $\phi \lor \neg \phi \equiv \top$
 💡Assume $p$ is true for $\Rightarrow$, as consequent always true if antecedent is false
 
-## Week 3: Predicates & Qualifiers
+---
+## 3. Predicates & Qualifiers
 #### Predicates
 - Statements that contain variables
 - Can have any number of variables
@@ -76,8 +78,8 @@ E.g. $p \land q \lor r$  means $(p \land q) \lor r$
 $\neg \forall x \space P(x) \equiv \exists x \space \neg P(x)$
 $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 - Move negations, change operators
-
-## Week 4: Proofs
+---
+## 4. Proofs
 ### Proof Strategies
 | Strategy         | Goal              | Approach                         |
 | ---------------- | ----------------- | -------------------------------- |
@@ -109,7 +111,9 @@ $\neg \exists x \space Q(x) \equiv \forall x \space \neg Q(x)$
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | $\forall$ | Let $x$ be an arbitrary element of $D$<br>Make no further assumptions of $x$ beyond $D$<br><br>🚨 $x$ must not be a free variable<br>which ensures x is truly arbitrary and not secretly fixed by some hypothesis | If we have $\forall x$, we can conclude $P(t)$ where $t \in D$                                               |
 | $\exists$ | If we have $P(t)$ where $t \in D$, we may conclude & take $t$ as witness                                                                                                                                          | If we have $\exists x$ and from the assumption $P(x_0)$, where $x_0$ is fresh, we may prove and conclude $Q$ |
-## Week 5: Set Theory
+
+---
+## 5. Set Theory
 - Sets: an <mark style="background: #FFB86CA6;">unordered</mark> collection of <mark style="background: #BBFABBA6;">distinct objects</mark> called elements.
 - Universal: $\mathcal{U}$, Empty: $\emptyset$
 - Difference: $A \backslash B = A \cap B^C$
@@ -151,8 +155,8 @@ Empty sets
 ### Set Restriction vs Projection
 - Truth set: $\{ x \space | \space x \in D \land P(x)\}$ (i.e. all elements of $D$, where $P(x)$ is true)
 - 
-
-## Week 6.1: Functions
+---
+## 6. Functions
 #### Properties of Functions
 1. Injective (i.e. one-to-one)
 	- If 2 outputs are the same, the inputs of those 2 should also be the same
@@ -161,11 +165,11 @@ Empty sets
 3. Bijective (i.e. one-to-one correspondence)
 	- If it's both <mark style="background: #FFB86CA6;">injective & surjective</mark>
 
-| Property               | Definition                                           | Arrow Diagram Intuition                             |     |
-| ---------------------- | ---------------------------------------------------- | --------------------------------------------------- | --- |
-| Injective (One-to-One) | $\forall x, y \in A.\, (f(x) = f(y) \implies x = y)$ | Every $b \in B$ has **at most one** incoming arrow  |     |
-| Surjective (Onto)      | $\forall b \in B.\, \exists a \in A.\, f(a) = b$     | Every $b \in B$ has **at least one** incoming arrow |     |
-| Bijective              | Both injective and surjective                        | Every $b \in B$ has **exactly one** incoming arrow  |     |
+| Property               | Definition                                           | Arrow Diagram Intuition                             |
+| ---------------------- | ---------------------------------------------------- | --------------------------------------------------- |
+| Injective (One-to-One) | $\forall x, y \in A.\, (f(x) = f(y) \implies x = y)$ | Every $b \in B$ has **at most one** incoming arrow  |
+| Surjective (Onto)      | $\forall b \in B.\, \exists a \in A.\, f(a) = b$     | Every $b \in B$ has **at least one** incoming arrow |
+| Bijective              | Both injective and surjective                        | Every $b \in B$ has **exactly one** incoming arrow  |
 
 | Property    | Definition                                                                                  | Exists          |
 | ----------- | ------------------------------------------------------------------------------------------- | --------------- |
@@ -173,7 +177,9 @@ Empty sets
 | Preimage    | Sets of value of a given output (e.g. $f^{-1}(b) = \{2, -2 \} \space \| \space f(b) = b^2$) | All functions   |
 | Image       | Folded set of range values (e.g. $\{ -2, -1, 0, 1, 2 \} \rightarrow \{0,1,4,9 \}$)          | Surjective only |
 | Composition | Take the value from the previous function as the argument                                   |                 |
-## Week 6.2 Relations
+
+---
+## 7. Relations
 Binary relation of R on A $= R \subseteq A \times A$
 
 | Property                                 | Definition                                                                     | Examples                 |
@@ -185,19 +191,28 @@ Binary relation of R on A $= R \subseteq A \times A$
 - Powers: $R^n= R \circ R^{n-1}$
 - Parital orders: Reflexive, antisymmetric and transitive
 - Equivalence Relation: Reflexive, symmetric, and transitive.
-## Week 7: Induction
+---
+## 8. Induction
 1. Prove base case $S(0)$
 2. Prove induction step $S(n) \Rightarrow S(n+1)$
 💡Sub R(n) into L(n), when you've found L(n+1)
 ### Structural Induction
 - Used for recursively defined structures
 - To prove $Z$, prove $A \rightarrow B \rightarrow C...$
-## Week 8: Advanced Set Theory
+---
+## 9. Advanced Set Theory
 - Min: $\cap$, Max: $\cup$
 - Partition: Split a large set into smaller sets
-
-## Week 9: Combinatorics
-- Choosing and arranging m out of n items
+- **Powerset of Partitioned Set**: If $A_1, \dots, A_n$ partition $B$, then $|\mathcal{P}(B)| = \prod_{i=1}^n |\mathcal{P}(A_i)| = \prod_{i=1}^n 2^{|A_i|}$.
+- **Counting Functions & Pigeonhole Principle**:
+  * Total functions: $|A \to B| = |B|^{|A|}$ (so $n$-variable truth tables number $2^{(2^n)}$).
+  * **Pigeonhole Principle**: If $|A| > |B|$, no injection $A \to B$ exists; if $|A| < |B|$, no surjection exists. Bijections between finite sets require $|A| = |B|$ (yielding $n!$ bijections).
+  * **Infinite Cardinality**: $\mathbb{N}, \mathbb{Z}, \mathbb{N}\times\mathbb{N}$ are <mark style="background: #FFB86CA6;">countably infinite</mark> ($\aleph_0$); no injection exists from $\mathbb{R}$ to $\mathbb{N}$.
+* **Fuzzy Sets**: Generalises $\mu_{\tilde{A}} : U \to [0, 1]$ to represent partial degrees of membership (e.g., triangular $\text{tri}(a,b,c)$ or trapezoidal $\text{trap}(a,b,c,d)$).
+---
+## 10. Combinatorics
+### Permutations
+- Order/Arrange $m$ elements from $n$ distinct items
 - $P(n,m) = \frac{n!}{(n-m)!}$
 - Repetition: $N= \frac{n!}{n_1!n_2!...n_k!}$, $n_i$ are the counts of each distinct symbol
 - Adjacency: Treat it as one block, then swap within the block (e.g. $7! \cdot 2!$)
@@ -209,7 +224,67 @@ Bijective: $n!$
 ### Counting Relations
 - from A to B: $2^{mn}$
 - on A (i.e. $A \times A$): $2^{m^2}$
-- Reflexive on A (i.e. must include all )
+- Reflexive on A (i.e. must include all $m$ diagonals): $2^{m(m-1)}$
+### Combination
+- Choose $k$ out of $n$ items
+- $\binom n k = \frac{n!}{k!(n-k)!}$
+- Binomial: $(x+y)^n=\sum^n_{k=0} \binom n k x^{n-k}y^k$
+- Pascal's Identity: $\binom n k = \binom{n-1}{k-1} + \binom{n-1|}{k}$
+- Counting subsets: $\sum^n_{k=0} \binom n k$
+- Multinomial: $\binom n {k_1,...,k_m} = \frac{n!}{k_1!...k_m!}$
+**Inclusion-Exclusion Principle**:
+  * Two sets: $|A \cup B| = |A| + |B| - |A \cap B|$.
+  * Three sets: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|$.
+---
+## 11. Probability
+| Name                         | Definition                                                    |
+| ---------------------------- | ------------------------------------------------------------- |
+| Sample space $\Omega$        | Set of all possible outcomes                                  |
+| Event $E \subseteq \Omega$   | Subset of outcomes                                            |
+| Probability Distribution $P$ | Assign a probability $[0,1]$ to each event in the event space |
+### Probability Space
+1. $P(\Omega) = 1$, i.e. all probability adds up to 1
+2. $P\left(\bigcup_i E_i\right) = \sum_i P(E_i)$, i.e. at most one mutually exclusive events can occur
+### Uniform Distribution
+- Every individual outcome has the exact same probability, within a finite sample space
+### Probability Distribution
+- $P(\emptyset) = 0$
+- If $S \subseteq T$ then $P(S) \leq P(T)$
+- $P(\bar S) = 1 - P(S)$
+- $P(S \cup T) \leq P(S) + P(T)$ and $P(S \cap T) \leq min(P(S), P(T))$
+- $P(S) = \sum_i P(S \cap T_i)$
+### Probability Table
+Given that $\Omega = \cup^n_{j=1} \space A_j$
+$$\begin{array}{c|cccc}
+ & A_1 & A_2 & \dots & A_n \\
+\hline
+ & P(A_1) & P(A_2) & \dots & P(A_n)
+\end{array}$$
+If $A$ is a partition, and $B$ is other partition
+$$\begin{array}{c|cccc|c}
+ & A_1 & A_2 & \dots & A_n & \\
+\hline
+B_1 & P(A_1 \cap B_1) & P(A_2 \cap B_1) & \dots & P(A_n \cap B_1) & P(B_1) \\
+B_2 & P(A_1 \cap B_2) & P(A_2 \cap B_2) & \dots & P(A_n \cap B_2) & P(B_2) \\
+\vdots & \vdots & \vdots & \ddots & \vdots & \\
+B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
+\hline
+ & P(A_1) & P(A_2) & \dots & P(A_n) & 
+\end{array}$$
+---
+## 12. Conditional Probability
+- $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$, i.e. Given that B has occurred, find probability of A
+- For a partition $\{B_i\}$ of $\Omega$, $P(A) = \sum_i P(A \mid B_i) P(B_i)$.
+- Bayes Theorem $$P(A|B) = \frac{P(B|A) \cdot P(A)}{P(B|A) \cdot P(A) + P(B|\bar A) \cdot P(\bar A)}$$
+- Independence: Probability of this event won't affect the others' probability
+---
+## 13. Random Variables
+- Probability Mass Function $p_X(x)$: $P(X=x)$
+- Cumulative Distribution Function $c_X(x)$: $P(X \leq x)$
+- Jointly Distributed: $P(X=2, Y=3)$
+- Marginal Distribution: $P(Y=y) = \sum_x P(X=x, Y=y)$
+---
+## 14. 
 
 
 ---
