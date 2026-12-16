@@ -200,8 +200,16 @@ Binary relation of R on A $= R \subseteq A \times A$
 - Choosing and arranging m out of n items
 - $P(n,m) = \frac{n!}{(n-m)!}$
 - Repetition: $N= \frac{n!}{n_1!n_2!...n_k!}$, $n_i$ are the counts of each distinct symbol
-- 
-
+- Adjacency: Treat it as one block, then swap within the block (e.g. $7! \cdot 2!$)
+- Circular order: $(n-1)!$
+### Counting Functions
+Arbitrary: $|B|^{|A|}$
+Injective: $P(|B|, |A|)$
+Bijective: $n!$
+### Counting Relations
+- from A to B: $2^{mn}$
+- on A (i.e. $A \times A$): $2^{m^2}$
+- Reflexive on A (i.e. must include all )
 
 
 ---
