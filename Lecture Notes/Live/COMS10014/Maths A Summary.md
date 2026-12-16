@@ -199,6 +199,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 ## Week 9: Combinatorics
 - Choosing and arranging m out of n items
 - $P(n,m) = \frac{n!}{(n-m)!}$
+- Repetition: $N= \frac{n!}{n_1!n_2!...n_k!}$, $n_i$ are the counts of each distinct symbol
 - 
 
 
