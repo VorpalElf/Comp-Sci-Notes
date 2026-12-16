@@ -195,6 +195,10 @@ Binary relation of R on A $= R \subseteq A \times A$
 ## Week 8: Advanced Set Theory
 - Min: $\cap$, Max: $\cup$
 - Partition: Split a large set into smaller sets
+
+## Week 9: Combinatorics
+- Choosing and arranging m out of n items
+- $P(n,m) = \frac{n!}{(n-m)!}$
 - 
 
 
