@@ -284,8 +284,15 @@ B_m & P(A_1 \cap B_m) & P(A_2 \cap B_m) & \dots & P(A_n \cap B_m) & P(B_m) \\
 - Jointly Distributed: $P(X=2, Y=3)$
 - Marginal Distribution: $P(Y=y) = \sum_x P(X=x, Y=y)$
 ---
-## 14. 
-
+## 14. Expectations
+### Expected Value
+- **Theoretical** <mark style="background: #FFB86CA6;">mean</mark>
+- $E[X+Y] = E[X] + E[Y]$
+- $E[cX]= c \cdot E[X]$
+- Holds even if random variables are not independent
+### Variance
+- Measures <mark style="background: #FFB86CA6;">how spread out</mark> the distribution <mark style="background: #BBFABBA6;">around its mean</mark>
+- 
 
 ---
 #Summary
