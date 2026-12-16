@@ -194,6 +194,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 - To prove $Z$, prove $A \rightarrow B \rightarrow C...$
 ## Week 8: Advanced Set Theory
 - Min: $\cap$, Max: $\cup$
+- Partition: Split a large set into smaller sets
 - 
 
 
