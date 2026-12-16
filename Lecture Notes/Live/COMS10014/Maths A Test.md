@@ -229,9 +229,7 @@ Binary relation of R on A $= R \subseteq A \times A$
 - Adjacency: Treat it as one block, then swap within the block (e.g. $7! \cdot 2!$)
 - Circular order: $(n-1)!$
 ### Counting Functions
-Arbitrary: $|B|^{|A|}$
-Injective: $P(|B|, |A|)$
-Bijective: $n!$
+Arbitrary: $|B|^{|A|}$     Injective: $P(|B|, |A|)$      Bijective: $n!$
 ### Counting Relations
 - from A to B: $2^{mn}$
 - on A (i.e. $A \times A$): $2^{m^2}$
@@ -267,15 +265,6 @@ Bijective: $n!$
 - $P(S \cup T) \leq P(S) + P(T)$ and $P(S \cap T) \leq min(P(S), P(T))$
 - $P(S) = \sum_i P(S \cap T_i)$
 ### Probability Table
-Given that $\Omega = \cup^n_{j=1} \space A_j$
-
-$$\begin{array}{c|cccc}
- & A_1 & A_2 & \dots & A_n \\
-\hline
- & P(A_1) & P(A_2) & \dots & P(A_n)
-\end{array}$$
-
-If $A$ is a partition, and $B$ is other partition
 $$\begin{array}{c|cccc|c}
  & A_1 & A_2 & \dots & A_n & \\
 \hline
