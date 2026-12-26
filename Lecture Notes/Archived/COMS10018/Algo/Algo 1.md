@@ -19,6 +19,7 @@ Prove that $f \in O(g)$
 Prove that $f \notin O(g)$
 - Proof by contradiction
 ⭐️ $\lim_{n\to\infty}\frac{f(n)}{g(n)}$ to find the range of $c$
+💡 You can make all terms with the same max power, when $n \leq n^k$ for all $n \geq 1$
 
 
 
