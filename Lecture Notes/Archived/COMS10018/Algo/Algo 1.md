@@ -18,6 +18,7 @@ Prove that $f \in O(g)$
 - Find $c, n_0$ such that $f(n) \leq c \cdot g(n)$, for all $n \geq n_0$
 Prove that $f \notin O(g)$
 - Proof by contradiction
+⭐️ $\lim_{n\to\infty}\frac{f(n)}{g(n)}$ to find the range of $c$
 
 
 
