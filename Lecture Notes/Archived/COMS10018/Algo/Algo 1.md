@@ -1,0 +1,20 @@
+---
+Date & Time: 26-12-2026 12:59
+Lecturer:
+Course Name:
+Lecture Name: Big O Notation
+---
+## Asymptotic Complexity
+- For large enough $n$, constant matters less
+- For small $n$, <mark style="background: #FFB86CA6;">most</mark> algorithms are fast anyway
+- $f(n) \geq g(n)$
+## Racetrack Principle
+If the following holds:
+1. $f(k) \geq g(k)$
+2. $f'(n) \geq g'(n)$ for every $n \geq k$
+Then for every $n \geq k$, it holds that $f(n) \geq g(n)$
+
+
+
+
+---
