@@ -13,7 +13,11 @@ If the following holds:
 1. $f(k) \geq g(k)$
 2. $f'(n) \geq g'(n)$ for every $n \geq k$
 Then for every $n \geq k$, it holds that $f(n) \geq g(n)$
-
+## Proofs
+Prove that $f \in O(g)$
+- Find $c, n_0$ such that $f(n) \leq c \cdot g(n)$, for all $n \geq n_0$
+Prove that $f \notin O(g)$
+- Proof by contradiction
 
 
 
